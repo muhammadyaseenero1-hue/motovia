@@ -36,3 +36,4 @@ Deploy the updated Apps Script as a new version of the existing web app deployme
 
 Next.js keeps the deployment token out of browser code. `/admin`, the bookings list API, and booking status updates require the signed, HTTP-only admin session. Customer booking creation and phone-verified booking lookup remain public.
 # motovia
+# motovia
